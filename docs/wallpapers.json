@@ -36,7 +36,11 @@
     "thumb": "thumbs/10320x4320/Made_some_OLED_friendly_stuff_21_9__3440x1440_1.webp",
     "full": "images/10320x4320/Made_some_OLED_friendly_stuff_21_9__3440x1440_1.png",
     "flair": "Dump",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Made some OLED friendly stuff 21 9  3440x1440 2",
@@ -47,7 +51,11 @@
     "thumb": "thumbs/10320x4320/Made_some_OLED_friendly_stuff_21_9__3440x1440_2.webp",
     "full": "images/10320x4320/Made_some_OLED_friendly_stuff_21_9__3440x1440_2.png",
     "flair": "Dump",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Made some OLED friendly stuff 21 9  3440x1440 3",
@@ -58,7 +66,11 @@
     "thumb": "thumbs/10320x4320/Made_some_OLED_friendly_stuff_21_9__3440x1440_3.webp",
     "full": "images/10320x4320/Made_some_OLED_friendly_stuff_21_9__3440x1440_3.png",
     "flair": "Dump",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Mont Blanc",
@@ -716,7 +728,11 @@
     "thumb": "thumbs/1916x821/Beneath_Crystal_Lake_3440_\u00d7_1440.webp",
     "full": "images/1916x821/Beneath_Crystal_Lake_3440_\u00d7_1440.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "This weeks wallpaper rotation  3440x1440 8",
@@ -1810,6 +1826,191 @@
       "posters"
     ],
     "description": "A close-up, high-contrast, two-tone image of a vintage concert poster for Nirvana, the Melvins, Dwarves, and Derelicts on September 22nd.",
+    "ai_probable": false
+  },
+  {
+    "title": "Some Kingdome Come II screens 2560x1080 vol 1 0",
+    "author": "Inevitable_Box_6194",
+    "resolution": "2560x1080",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-07",
+    "thumb": "thumbs/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_1_0.webp",
+    "full": "images/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_1_0.jpg",
+    "flair": "Gaming",
+    "ai": false,
+    "keywords": [
+      "medieval",
+      "knight",
+      "armor",
+      "village",
+      "battle",
+      "historical",
+      "fantasy",
+      "wounded",
+      "fallen"
+    ],
+    "title_keywords": [
+      "some",
+      "kingdome",
+      "come",
+      "screens",
+      "vol"
+    ],
+    "description": "A medieval knight in armor sits wounded against a stone wall in a village gateway with fallen bodies in the background.",
+    "ai_probable": false
+  },
+  {
+    "title": "Some Kingdome Come II screens 2560x1080 vol 1 1",
+    "author": "Inevitable_Box_6194",
+    "resolution": "2560x1080",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-07",
+    "thumb": "thumbs/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_1_1.webp",
+    "full": "images/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_1_1.jpg",
+    "flair": "Gaming",
+    "ai": false,
+    "keywords": [
+      "warriors",
+      "battle",
+      "fire",
+      "village",
+      "chaos",
+      "night",
+      "smoke",
+      "historical",
+      "fantasy"
+    ],
+    "title_keywords": [
+      "some",
+      "kingdome",
+      "come",
+      "screens",
+      "vol"
+    ],
+    "description": "A chaotic scene of warriors fighting in a village engulfed in flames under a dark, smoke-filled sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "Some Kingdome Come II screens 2560x1080 vol 2 0",
+    "author": "Inevitable_Box_6194",
+    "resolution": "2560x1080",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-08",
+    "thumb": "thumbs/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_2_0.webp",
+    "full": "images/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_2_0.jpg",
+    "flair": "Gaming",
+    "ai": false,
+    "keywords": [
+      "fantasy",
+      "medieval",
+      "knight",
+      "warrior",
+      "sword",
+      "bow and arrow",
+      "male",
+      "dark",
+      "cinematic",
+      "rpg"
+    ],
+    "title_keywords": [
+      "some",
+      "kingdome",
+      "come",
+      "screens",
+      "vol"
+    ],
+    "description": "A split image showing a close-up of a person in armor with a sword and a quivver of arrows, and a man with a mustache reclining and holding a goblet.",
+    "ai_probable": false
+  },
+  {
+    "title": "Some Kingdome Come II screens 2560x1080 vol 2 1",
+    "author": "Inevitable_Box_6194",
+    "resolution": "2560x1080",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-08",
+    "thumb": "thumbs/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_2_1.webp",
+    "full": "images/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_2_1.jpg",
+    "flair": "Gaming",
+    "ai": false,
+    "keywords": [
+      "knight",
+      "armor",
+      "medieval",
+      "dark",
+      "fantasy",
+      "historical",
+      "warrior",
+      "man"
+    ],
+    "title_keywords": [
+      "some",
+      "kingdome",
+      "come",
+      "screens",
+      "vol"
+    ],
+    "description": "A man in dark, ornate armor with a helmet and a beard stands in a dimly lit, dark setting.",
+    "ai_probable": false
+  },
+  {
+    "title": "Some Kingdome Come II screens 2560x1080 vol 2 2",
+    "author": "Inevitable_Box_6194",
+    "resolution": "2560x1080",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-08",
+    "thumb": "thumbs/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_2_2.webp",
+    "full": "images/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_2_2.jpg",
+    "flair": "Gaming",
+    "ai": false,
+    "keywords": [
+      "dark",
+      "man",
+      "robe",
+      "armor",
+      "medieval",
+      "fantasy",
+      "cinematic",
+      "drama"
+    ],
+    "title_keywords": [
+      "some",
+      "kingdome",
+      "come",
+      "screens",
+      "vol"
+    ],
+    "description": "A man in a red robe sits in a dark room holding a drink, facing a shadowy figure in armor.",
+    "ai_probable": false
+  },
+  {
+    "title": "Some Kingdome Come II screens 2560x1080 vol 2 3",
+    "author": "Inevitable_Box_6194",
+    "resolution": "2560x1080",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-08",
+    "thumb": "thumbs/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_2_3.webp",
+    "full": "images/2560x1080/Some_Kingdome_Come_II_screens_2560x1080_vol_2_3.jpg",
+    "flair": "Gaming",
+    "ai": false,
+    "keywords": [
+      "choke",
+      "dagger",
+      "dark",
+      "hooded",
+      "violence",
+      "confrontation",
+      "fantasy",
+      "cinematic",
+      "drama"
+    ],
+    "title_keywords": [
+      "some",
+      "kingdome",
+      "come",
+      "screens",
+      "vol"
+    ],
+    "description": "A hooded figure is choking a bald man while holding a dagger, all illuminated by a warm, dim light in a dark setting.",
     "ai_probable": false
   },
   {
@@ -9809,7 +10010,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_0.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_0.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 1",
@@ -9820,7 +10025,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_1.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_1.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 2",
@@ -9831,7 +10040,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_2.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_2.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 3",
@@ -9842,7 +10055,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_3.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_3.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 4",
@@ -9853,7 +10070,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_4.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_4.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 5",
@@ -9864,7 +10085,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_5.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_5.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 6",
@@ -9875,7 +10100,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_6.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_6.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 7",
@@ -9886,7 +10115,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_7.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_7.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 8",
@@ -9897,7 +10130,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_8.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_8.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Dreams 3440x1440 9",
@@ -9908,7 +10145,11 @@
     "thumb": "thumbs/3440x1440/Azure_Dreams_3440x1440_9.webp",
     "full": "images/3440x1440/Azure_Dreams_3440x1440_9.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Azure Shore",
@@ -16198,7 +16439,11 @@
     "thumb": "thumbs/3440x1440/Cyberpunk_photography_x_0.webp",
     "full": "images/3440x1440/Cyberpunk_photography_x_0.png",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Cyberpunk photography x 1",
@@ -16209,7 +16454,11 @@
     "thumb": "thumbs/3440x1440/Cyberpunk_photography_x_1.webp",
     "full": "images/3440x1440/Cyberpunk_photography_x_1.png",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Cyberpunk photography x 2",
@@ -16220,7 +16469,11 @@
     "thumb": "thumbs/3440x1440/Cyberpunk_photography_x_2.webp",
     "full": "images/3440x1440/Cyberpunk_photography_x_2.png",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Cyberpunk photography x 3",
@@ -16231,7 +16484,11 @@
     "thumb": "thumbs/3440x1440/Cyberpunk_photography_x_3.webp",
     "full": "images/3440x1440/Cyberpunk_photography_x_3.png",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Cyberpunk photography x 4",
@@ -16242,7 +16499,11 @@
     "thumb": "thumbs/3440x1440/Cyberpunk_photography_x_4.webp",
     "full": "images/3440x1440/Cyberpunk_photography_x_4.png",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Cyberpunk photography x 5",
@@ -16253,7 +16514,11 @@
     "thumb": "thumbs/3440x1440/Cyberpunk_photography_x_5.webp",
     "full": "images/3440x1440/Cyberpunk_photography_x_5.png",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Cyberpunk photography x 6",
@@ -16264,7 +16529,11 @@
     "thumb": "thumbs/3440x1440/Cyberpunk_photography_x_6.webp",
     "full": "images/3440x1440/Cyberpunk_photography_x_6.png",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Cyberpunk photography x 7",
@@ -16275,7 +16544,11 @@
     "thumb": "thumbs/3440x1440/Cyberpunk_photography_x_7.webp",
     "full": "images/3440x1440/Cyberpunk_photography_x_7.png",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Cyborg",
@@ -16984,7 +17257,11 @@
     "thumb": "thumbs/3440x1440/Dark_wolfcloud_3440x1440.webp",
     "full": "images/3440x1440/Dark_wolfcloud_3440x1440.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Day of the Tentacle",
@@ -45037,7 +45314,11 @@
     "thumb": "thumbs/3440x1440/Phantom_blade_zero_3440x1440_0.webp",
     "full": "images/3440x1440/Phantom_blade_zero_3440x1440_0.jpg",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Phantom blade zero 3440x1440 1",
@@ -45048,7 +45329,11 @@
     "thumb": "thumbs/3440x1440/Phantom_blade_zero_3440x1440_1.webp",
     "full": "images/3440x1440/Phantom_blade_zero_3440x1440_1.jpg",
     "flair": "Gaming",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Photos of Moss by me No AI 3440 x 1440 0",
@@ -45636,7 +45921,11 @@
     "thumb": "thumbs/3440x1440/Purple_color_edit_Into_The_Spider_Verse_3440x1440.webp",
     "full": "images/3440x1440/Purple_color_edit_Into_The_Spider_Verse_3440x1440.png",
     "flair": "Media",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Quiet Morning in Old Town",
@@ -45734,7 +46023,11 @@
     "thumb": "thumbs/3440x1440/RPG_Characters_Archetypes_3440x1440_0.webp",
     "full": "images/3440x1440/RPG_Characters_Archetypes_3440x1440_0.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "RPG Characters Archetypes 3440x1440 1",
@@ -45745,7 +46038,11 @@
     "thumb": "thumbs/3440x1440/RPG_Characters_Archetypes_3440x1440_1.webp",
     "full": "images/3440x1440/RPG_Characters_Archetypes_3440x1440_1.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "RPG Characters Archetypes 3440x1440 2",
@@ -45756,7 +46053,11 @@
     "thumb": "thumbs/3440x1440/RPG_Characters_Archetypes_3440x1440_2.webp",
     "full": "images/3440x1440/RPG_Characters_Archetypes_3440x1440_2.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "RPG Characters Archetypes 3440x1440 3",
@@ -45767,7 +46068,11 @@
     "thumb": "thumbs/3440x1440/RPG_Characters_Archetypes_3440x1440_3.webp",
     "full": "images/3440x1440/RPG_Characters_Archetypes_3440x1440_3.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "RPG Characters Archetypes 3440x1440 4",
@@ -45778,7 +46083,11 @@
     "thumb": "thumbs/3440x1440/RPG_Characters_Archetypes_3440x1440_4.webp",
     "full": "images/3440x1440/RPG_Characters_Archetypes_3440x1440_4.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "RPG Characters Archetypes 3440x1440 5",
@@ -45789,7 +46098,11 @@
     "thumb": "thumbs/3440x1440/RPG_Characters_Archetypes_3440x1440_5.webp",
     "full": "images/3440x1440/RPG_Characters_Archetypes_3440x1440_5.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "RPG Characters Archetypes 3440x1440 6",
@@ -45800,7 +46113,11 @@
     "thumb": "thumbs/3440x1440/RPG_Characters_Archetypes_3440x1440_6.webp",
     "full": "images/3440x1440/RPG_Characters_Archetypes_3440x1440_6.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Radiohead   In Rainbows",
@@ -60668,7 +60985,11 @@
     "thumb": "thumbs/3440x1440/halloween_fun_3440x1440_7.webp",
     "full": "images/3440x1440/halloween_fun_3440x1440_7.jpg",
     "flair": "",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "halloween fun 3440x1440 8",
@@ -62034,7 +62355,11 @@
     "thumb": "thumbs/3440x1444/Waterfall_Day_&_Night_3440_x_1440_0.webp",
     "full": "images/3440x1444/Waterfall_Day_&_Night_3440_x_1440_0.jpg",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Waterfall Day & Night 3440 x 1440 1",
@@ -62045,7 +62370,11 @@
     "thumb": "thumbs/3440x1444/Waterfall_Day_&_Night_3440_x_1440_1.webp",
     "full": "images/3440x1444/Waterfall_Day_&_Night_3440_x_1440_1.jpg",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "",
@@ -62383,6 +62712,35 @@
     ],
     "description": "A panoramic view of jagged, snow-capped mountains under a partially cloudy blue sky, with a rugged foreground.",
     "ai_probable": false
+  },
+  {
+    "title": "Distant planet 3440 x 1440",
+    "author": "The_Hubster",
+    "resolution": "3440x1459",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-08",
+    "thumb": "thumbs/3440x1459/Distant_planet_3440_x_1440.webp",
+    "full": "images/3440x1459/Distant_planet_3440_x_1440.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "space",
+      "astronaut",
+      "spaceship",
+      "alien landscape",
+      "canyon",
+      "planets",
+      "nebula",
+      "sci-fi",
+      "fantasy",
+      "vibrant"
+    ],
+    "title_keywords": [
+      "distant",
+      "planet"
+    ],
+    "description": "An astronaut stands on a cliff overlooking a vibrant purple canyon, with a spaceship parked nearby and multiple planets and a colorful nebula in the alien sky.",
+    "ai_probable": true
   },
   {
     "title": "Boy on the street",
@@ -64930,7 +65288,11 @@
     "thumb": "thumbs/3840x1080/Dump_Mix_1_3840x1080_10.webp",
     "full": "images/3840x1080/Dump_Mix_1_3840x1080_10.jpg",
     "flair": "",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Dump Mix 1 3840x1080 11",
@@ -69267,7 +69629,11 @@
     "thumb": "thumbs/3840x1080/Nature_Mix_Vol_1_3840x1080_8.webp",
     "full": "images/3840x1080/Nature_Mix_Vol_1_3840x1080_8.jpg",
     "flair": "",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Nature Mix Vol 1 3840x1080 9",
@@ -81390,6 +81756,34 @@
     "ai_probable": false
   },
   {
+    "title": "A Place in the Clouds",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-07",
+    "thumb": "thumbs/5120x1440/A_Place_in_the_Clouds_5120x1440.webp",
+    "full": "images/5120x1440/A_Place_in_the_Clouds_5120x1440.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "fantasy",
+      "floating islands",
+      "sunset",
+      "moonlight",
+      "clouds",
+      "houses",
+      "trees",
+      "dreamy",
+      "panoramic"
+    ],
+    "title_keywords": [
+      "place",
+      "clouds"
+    ],
+    "description": "A panoramic fantastical landscape featuring floating islands with houses and trees above a sea of pink and orange clouds, transitioning from sunset to a moonlit night.",
+    "ai_probable": true
+  },
+  {
     "title": "A Storm is Coming",
     "author": "Unknown",
     "resolution": "5120x1440",
@@ -88635,7 +89029,11 @@
     "thumb": "thumbs/5120x1440/Half_Under_Water_5120x1440.webp",
     "full": "images/5120x1440/Half_Under_Water_5120x1440.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Happy Zlda 5120 x 1440",
@@ -97254,7 +97652,11 @@
     "thumb": "thumbs/5120x1440/Weeping_Sunset_5120x1440.webp",
     "full": "images/5120x1440/Weeping_Sunset_5120x1440.png",
     "flair": "AI",
-    "ai": true
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Where Light Finds Its Way",
@@ -98931,6 +99333,37 @@
     "ai_probable": false
   },
   {
+    "title": "A mirage of from behind Burj Al Arab",
+    "author": "acoolrocket",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-08",
+    "thumb": "thumbs/5120x2160/A_mirage_of_from_behind_Burj_Al_Arab_5120x2160.webp",
+    "full": "images/5120x2160/A_mirage_of_from_behind_Burj_Al_Arab_5120x2160.png",
+    "flair": "Cities",
+    "ai": false,
+    "keywords": [
+      "dubai",
+      "burj al arab",
+      "cityscape",
+      "skyline",
+      "water",
+      "ocean",
+      "architecture",
+      "travel",
+      "modern",
+      "uae"
+    ],
+    "title_keywords": [
+      "mirage",
+      "behind",
+      "burj",
+      "arab"
+    ],
+    "description": "A panoramic view of the Dubai cityscape, featuring the iconic Burj Al Arab hotel and a distant skyline across sparkling blue water under a clear sky.",
+    "ai_probable": false
+  },
+  {
     "title": "Abstract Shadows",
     "author": "Unknown",
     "resolution": "5120x2160",
@@ -98999,7 +99432,11 @@
     "thumb": "thumbs/5120x2160/Apophysis_Flame_5120x2160.webp",
     "full": "images/5120x2160/Apophysis_Flame_5120x2160.png",
     "flair": "Abstract",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Approach Storm by Martin Johnson Heade",
@@ -100549,7 +100986,11 @@
     "thumb": "thumbs/5120x2160/Ethereal_Currents__5120x2160.webp",
     "full": "images/5120x2160/Ethereal_Currents__5120x2160.jpg",
     "flair": "Abstract",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Evolution of resolution",
@@ -100988,7 +101429,11 @@
     "thumb": "thumbs/5120x2160/Fractal_Set_Fractal_Explorer_5120x2160.webp",
     "full": "images/5120x2160/Fractal_Set_Fractal_Explorer_5120x2160.png",
     "flair": "Abstract",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Fractal Set with Quaternions",
@@ -100999,7 +101444,11 @@
     "thumb": "thumbs/5120x2160/Fractal_Set_with_Quaternions_5120x2160.webp",
     "full": "images/5120x2160/Fractal_Set_with_Quaternions_5120x2160.png",
     "flair": "Abstract",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "GTA VI   South of Leonida Keys 5120x2160 0",
@@ -101427,7 +101876,11 @@
     "thumb": "thumbs/5120x2160/Hyperwave_Flow_5120x2160.webp",
     "full": "images/5120x2160/Hyperwave_Flow_5120x2160.jpg",
     "flair": "Abstract",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Icons",
@@ -121637,7 +122090,11 @@
     "thumb": "thumbs/6880x2880/Made_some_OLED_friendly_stuff_21_9__3440x1440_0.webp",
     "full": "images/6880x2880/Made_some_OLED_friendly_stuff_21_9__3440x1440_0.png",
     "flair": "Dump",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "Metallic swirl",
@@ -127309,7 +127766,11 @@
     "thumb": "thumbs/7680x2160/My_own_generator_OC__7680x2160.webp",
     "full": "images/7680x2160/My_own_generator_OC__7680x2160.jpg",
     "flair": "Abstract",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 01 04 21 9 & 32 9  7680x2160 0",
@@ -173637,7 +174098,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_0.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_0.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 22 21 9 & 32 9  7680x2160 1",
@@ -173648,7 +174113,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_1.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_1.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 22 21 9 & 32 9  7680x2160 2",
@@ -173659,7 +174128,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_2.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_2.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 22 21 9 & 32 9  7680x2160 3",
@@ -173670,7 +174143,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_3.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_3.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 22 21 9 & 32 9  7680x2160 4",
@@ -173681,7 +174158,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_4.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_4.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 22 21 9 & 32 9  7680x2160 5",
@@ -173692,7 +174173,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_5.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_5.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 22 21 9 & 32 9  7680x2160 6",
@@ -173703,7 +174188,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_6.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_6.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 22 21 9 & 32 9  7680x2160 7",
@@ -173714,7 +174203,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_7.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_7.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 22 21 9 & 32 9  7680x2160 8",
@@ -173725,7 +174218,11 @@
     "thumb": "thumbs/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_8.webp",
     "full": "images/7680x2160/My_weekly_drop_11_22_21_9_&_32_9__7680x2160_8.jpg",
     "flair": "32:9",
-    "ai": false
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
+    "ai_probable": false
   },
   {
     "title": "My weekly drop 11 23 21 9 & 32 9  7680x2160 0",
@@ -181466,6 +181963,36 @@
     "ai_probable": false
   },
   {
+    "title": "Remembering Dali by Serdar Camlica",
+    "author": "serdarcamlica",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-08",
+    "thumb": "thumbs/7680x2160/Remembering_Dali_by_Serdar_Camlica_7680x2160.webp",
+    "full": "images/7680x2160/Remembering_Dali_by_Serdar_Camlica_7680x2160.jpg",
+    "flair": "32:9",
+    "ai": false,
+    "keywords": [
+      "abstract",
+      "monochromatic",
+      "dark",
+      "smoke",
+      "organic",
+      "fluid",
+      "black and white",
+      "minimalist",
+      "pattern"
+    ],
+    "title_keywords": [
+      "remembering",
+      "dali",
+      "serdar",
+      "camlica"
+    ],
+    "description": "A dark, monochromatic image featuring abstract, fluid shapes and amorphous structures that resemble smoke or organic forms, with a repeating pattern.",
+    "ai_probable": true
+  },
+  {
     "title": "Res and monitor sizes 32 9 edition 7680x2160 0",
     "author": "Unknown",
     "resolution": "7680x2160",
@@ -184473,6 +185000,21 @@
       "altay"
     ],
     "description": "A dark, panoramic view of shadowy, jagged mountains or hills receding into the distance under a dusky or misty sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "Ural Altay OC",
+    "author": "Unknown",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "",
+    "thumb": "thumbs/7680x2160/Ural_Altay_OC__7680x2160.webp",
+    "full": "images/7680x2160/Ural_Altay_OC__7680x2160.jpg",
+    "flair": "",
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [],
+    "description": "",
     "ai_probable": false
   },
   {
