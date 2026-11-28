@@ -6231,6 +6231,83 @@
     "ai_probable": false
   },
   {
+    "title": "3440x1440 0",
+    "author": "Lindomarr",
+    "resolution": "3440x1440",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-12",
+    "thumb": "thumbs/3440x1440/3440x1440_0.webp",
+    "full": "images/3440x1440/3440x1440_0.gif",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "ascii art",
+      "hands",
+      "minimalist",
+      "black and white",
+      "symbol",
+      "snowflake",
+      "pixel art",
+      "digital art",
+      "text art",
+      "abstract"
+    ],
+    "title_keywords": [],
+    "description": "A minimalist black and white ASCII art representation of two hands reaching towards a central snowflake-like symbol.",
+    "ai_probable": false
+  },
+  {
+    "title": "3440x1440 1",
+    "author": "Lindomarr",
+    "resolution": "3440x1440",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-12",
+    "thumb": "thumbs/3440x1440/3440x1440_1.webp",
+    "full": "images/3440x1440/3440x1440_1.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "abstract",
+      "pixel art",
+      "snowflake",
+      "digital",
+      "black background",
+      "geometric",
+      "minimalist",
+      "glitch",
+      "tech"
+    ],
+    "title_keywords": [],
+    "description": "An abstract, pixelated snowflake-like symbol made of light blue lines and dashes against a black background.",
+    "ai_probable": false
+  },
+  {
+    "title": "3440x1440 2",
+    "author": "Lindomarr",
+    "resolution": "3440x1440",
+    "aspect_ratio": "21:9",
+    "date": "2026-11-12",
+    "thumb": "thumbs/3440x1440/3440x1440_2.webp",
+    "full": "images/3440x1440/3440x1440_2.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "abstract",
+      "text",
+      "code",
+      "pixelated",
+      "digital",
+      "glitch",
+      "monochrome",
+      "dark",
+      "minimalist",
+      "pattern"
+    ],
+    "title_keywords": [],
+    "description": "A dark, textured background features a central vertical band of white, pixelated, abstract characters resembling text or code.",
+    "ai_probable": false
+  },
+  {
     "title": "3D Fractal",
     "author": "Unknown",
     "resolution": "3440x1440",
@@ -87811,6 +87888,209 @@
     ],
     "description": "A dark, atmospheric panoramic view of a futuristic city skyline at dusk with glowing red and purple lights.",
     "ai_probable": true
+  },
+  {
+    "title": "Earth Illustrated 5120x1440 0",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-11",
+    "thumb": "thumbs/5120x1440/Earth_Illustrated_5120x1440_0.webp",
+    "full": "images/5120x1440/Earth_Illustrated_5120x1440_0.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "forest",
+      "autumn",
+      "fall",
+      "path",
+      "trees",
+      "leaves",
+      "misty",
+      "nature",
+      "magical",
+      "seasonal"
+    ],
+    "title_keywords": [
+      "earth",
+      "illustrated"
+    ],
+    "description": "A mystical forest path, covered in fallen leaves, winds through ancient trees with vibrant red and orange autumn foliage under a soft, misty light.",
+    "ai_probable": false
+  },
+  {
+    "title": "Earth Illustrated 5120x1440 1",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-11",
+    "thumb": "thumbs/5120x1440/Earth_Illustrated_5120x1440_1.webp",
+    "full": "images/5120x1440/Earth_Illustrated_5120x1440_1.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "desert",
+      "dunes",
+      "sand",
+      "trees",
+      "dead trees",
+      "nature",
+      "landscape",
+      "sossusvlei",
+      "namibia",
+      "arid"
+    ],
+    "title_keywords": [
+      "earth",
+      "illustrated"
+    ],
+    "description": "A panoramic view of a desert landscape with large orange sand dunes and sparse dead trees under a hazy sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "Earth Illustrated 5120x1440 2",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-11",
+    "thumb": "thumbs/5120x1440/Earth_Illustrated_5120x1440_2.webp",
+    "full": "images/5120x1440/Earth_Illustrated_5120x1440_2.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "pixel art",
+      "jungle",
+      "river",
+      "forest",
+      "nature",
+      "green",
+      "tropical",
+      "landscape",
+      "retro",
+      "8bit"
+    ],
+    "title_keywords": [
+      "earth",
+      "illustrated"
+    ],
+    "description": "A pixel art landscape depicting a lush green jungle scene with a calm river flowing through it, illuminated by soft light.",
+    "ai_probable": false
+  },
+  {
+    "title": "Earth Illustrated 5120x1440 3",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-11",
+    "thumb": "thumbs/5120x1440/Earth_Illustrated_5120x1440_3.webp",
+    "full": "images/5120x1440/Earth_Illustrated_5120x1440_3.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "desert",
+      "oasis",
+      "palm trees",
+      "river",
+      "mountains",
+      "valley",
+      "nature",
+      "landscape",
+      "arid",
+      "tropical"
+    ],
+    "title_keywords": [
+      "earth",
+      "illustrated"
+    ],
+    "description": "A vibrant panoramic landscape features numerous palm trees framing a lush river valley with distant desert mountains under a clear sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "Earth Illustrated 5120x1440 4",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-11",
+    "thumb": "thumbs/5120x1440/Earth_Illustrated_5120x1440_4.webp",
+    "full": "images/5120x1440/Earth_Illustrated_5120x1440_4.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "pixel art",
+      "landscape",
+      "mountains",
+      "lake",
+      "autumn",
+      "fall",
+      "trees",
+      "nature",
+      "scenic",
+      "snow-capped"
+    ],
+    "title_keywords": [
+      "earth",
+      "illustrated"
+    ],
+    "description": "A panoramic pixel art landscape depicts a serene lake framed by autumnal trees and majestic snow-capped mountains under a clear blue sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "Earth Illustrated 5120x1440 5",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-11",
+    "thumb": "thumbs/5120x1440/Earth_Illustrated_5120x1440_5.webp",
+    "full": "images/5120x1440/Earth_Illustrated_5120x1440_5.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "winter",
+      "forest",
+      "snow",
+      "mountains",
+      "pine trees",
+      "nature",
+      "landscape",
+      "cold",
+      "blue",
+      "outdoors"
+    ],
+    "title_keywords": [
+      "earth",
+      "illustrated"
+    ],
+    "description": "A snowy winter forest scene with tall pine trees, snow-covered rocks, and a distant mountain peak reflecting sunlight, all under a blue sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "Earth Illustrated 5120x1440 6",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-11",
+    "thumb": "thumbs/5120x1440/Earth_Illustrated_5120x1440_6.webp",
+    "full": "images/5120x1440/Earth_Illustrated_5120x1440_6.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "rice fields",
+      "terraces",
+      "bali",
+      "palm trees",
+      "jungle",
+      "nature",
+      "landscape",
+      "tropical",
+      "asia",
+      "green"
+    ],
+    "title_keywords": [
+      "earth",
+      "illustrated"
+    ],
+    "description": "A panoramic view of lush green rice terraces and palm trees with sunlight filtering through the leaves.",
+    "ai_probable": false
   },
   {
     "title": "Erica Ship Flyer",
