@@ -98,3 +98,6 @@ __pycache__/
 backfill.py
 fix-resolutions.py
 batch-push.sh
+re-scrape.py
+diagnose.py
+missed.txt
