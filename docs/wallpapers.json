@@ -89143,6 +89143,35 @@
     "ai_probable": false
   },
   {
+    "title": "Framed Paradise",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-11-28",
+    "thumb": "thumbs/5120x1440/Framed_Paradise_5120x1440.webp",
+    "full": "images/5120x1440/Framed_Paradise_5120x1440.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "cave",
+      "waterfall",
+      "tropical",
+      "jungle",
+      "nature",
+      "landscape",
+      "fantasy",
+      "lush",
+      "serene",
+      "illustration"
+    ],
+    "title_keywords": [
+      "framed",
+      "paradise"
+    ],
+    "description": "A panoramic view from inside a dark cave opening to a lush, sunlit tropical landscape with multiple waterfalls cascading into a serene blue pool.",
+    "ai_probable": true
+  },
+  {
     "title": "French Alps",
     "author": "Unknown",
     "resolution": "5120x1440",
