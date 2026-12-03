@@ -101737,6 +101737,25 @@
     "ai_probable": true
   },
   {
+    "title": "Fractal Set   CubicFN",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-02",
+    "thumb": "thumbs/5120x2160/Fractal_Set___CubicFN_5120x2160.webp",
+    "full": "images/5120x2160/Fractal_Set___CubicFN_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [
+      "fractal",
+      "set",
+      "cubicfn"
+    ],
+    "description": "",
+    "ai_probable": false
+  },
+  {
     "title": "Fractal Set   Julia",
     "author": "Tzorben",
     "resolution": "5120x2160",
