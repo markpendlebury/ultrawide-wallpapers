@@ -97920,6 +97920,25 @@
     "ai_probable": true
   },
   {
+    "title": "Where Worlds Meet",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-03",
+    "thumb": "thumbs/5120x1440/Where_Worlds_Meet_5120x1440.webp",
+    "full": "images/5120x1440/Where_Worlds_Meet_5120x1440.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [],
+    "title_keywords": [
+      "where",
+      "worlds",
+      "meet"
+    ],
+    "description": "",
+    "ai_probable": false
+  },
+  {
     "title": "Whispers of Seven",
     "author": "Unknown",
     "resolution": "5120x1440",
@@ -101831,6 +101850,25 @@
       "set",
       "quaternions",
       "alt"
+    ],
+    "description": "",
+    "ai_probable": false
+  },
+  {
+    "title": "Fractal   Simple Julia",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-03",
+    "thumb": "thumbs/5120x2160/Fractal___Simple_Julia_5120x2160.webp",
+    "full": "images/5120x2160/Fractal___Simple_Julia_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [
+      "fractal",
+      "simple",
+      "julia"
     ],
     "description": "",
     "ai_probable": false
