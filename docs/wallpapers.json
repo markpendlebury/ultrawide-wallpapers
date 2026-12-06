@@ -101924,6 +101924,26 @@
     "ai_probable": true
   },
   {
+    "title": "Fractal Ser Created With Quaternions",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-05",
+    "thumb": "thumbs/5120x2160/Fractal_Ser_Created_With_Quaternions_5120x2160.webp",
+    "full": "images/5120x2160/Fractal_Ser_Created_With_Quaternions_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [
+      "fractal",
+      "ser",
+      "created",
+      "quaternions"
+    ],
+    "description": "",
+    "ai_probable": false
+  },
+  {
     "title": "Fractal Set Fractal Explorer",
     "author": "Tzorben",
     "resolution": "5120x2160",
@@ -122325,6 +122345,26 @@
       "mars"
     ],
     "description": "A panoramic view of a barren Martian-like landscape with reddish-brown soil and scattered rocks under a bright light.",
+    "ai_probable": false
+  },
+  {
+    "title": "Alien Worlds III by dpcdpc11",
+    "author": "dpcdpc11",
+    "resolution": "6880x2880",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-05",
+    "thumb": "thumbs/6880x2880/Alien_Worlds_III_by_dpcdpc11_5120x2880.webp",
+    "full": "images/6880x2880/Alien_Worlds_III_by_dpcdpc11_5120x2880.png",
+    "flair": "Space",
+    "ai": false,
+    "keywords": [],
+    "title_keywords": [
+      "alien",
+      "worlds",
+      "iii",
+      "dpcdpc11"
+    ],
+    "description": "",
     "ai_probable": false
   },
   {
