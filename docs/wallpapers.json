@@ -2480,14 +2480,23 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_0.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "painting",
+      "winter",
+      "snow",
+      "village",
+      "people",
+      "horses",
+      "traditional",
+      "art"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "A classic oil painting depicting villagers in traditional clothing interacting amidst a snowy rural landscape with wooden houses.",
     "ai_probable": false
   },
   {
@@ -2500,14 +2509,23 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_1.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "winter",
+      "snow",
+      "landscape",
+      "vintage",
+      "painting",
+      "forest",
+      "horses",
+      "illustration"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "A vintage winter landscape illustration depicts people and horses working amidst snow-covered evergreen trees and wooden structures.",
     "ai_probable": false
   },
   {
@@ -2520,14 +2538,23 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_2.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "painting",
+      "winter",
+      "snow",
+      "cabin",
+      "landscape",
+      "vintage",
+      "rustic",
+      "forest"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "A classic oil painting depicting a rustic log cabin nestled in a snowy winter landscape with people and animals outside.",
     "ai_probable": false
   },
   {
@@ -2540,14 +2567,22 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_3.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "landscape",
+      "mountain",
+      "snow",
+      "art",
+      "vintage",
+      "traditional",
+      "japan"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "A traditional Japanese woodblock print depicting a snowy mountain landscape with sparse trees and calligraphy seals.",
     "ai_probable": false
   },
   {
@@ -2560,14 +2595,23 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_4.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "painting",
+      "horses",
+      "winter",
+      "snow",
+      "vintage",
+      "art",
+      "cityscape",
+      "carriage"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "A classic oil painting depicting horse-drawn carriages navigating through a snowy urban landscape.",
     "ai_probable": false
   },
   {
@@ -89304,6 +89348,231 @@
     "ai_probable": true
   },
   {
+    "title": "Glowing Flower Series 5120x1440 0",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x1440/Glowing_Flower_Series_5120x1440_0.webp",
+    "full": "images/5120x1440/Glowing_Flower_Series_5120x1440_0.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "flowers",
+      "neon",
+      "pixel art",
+      "storm",
+      "lightning",
+      "night",
+      "glowing",
+      "rainbow",
+      "nature"
+    ],
+    "title_keywords": [
+      "glowing",
+      "flower",
+      "series"
+    ],
+    "description": "A vibrant field of glowing neon flowers blooms under a dark, stormy night sky illuminated by lightning.",
+    "ai_probable": true
+  },
+  {
+    "title": "Glowing Flower Series 5120x1440 1",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x1440/Glowing_Flower_Series_5120x1440_1.webp",
+    "full": "images/5120x1440/Glowing_Flower_Series_5120x1440_1.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "flowers",
+      "pixel art",
+      "sunset",
+      "glowing",
+      "rainbow",
+      "nature",
+      "retro",
+      "landscape"
+    ],
+    "title_keywords": [
+      "glowing",
+      "flower",
+      "series"
+    ],
+    "description": "A vibrant field of glowing flowers under a dramatic sunset.",
+    "ai_probable": true
+  },
+  {
+    "title": "Glowing Flower Series 5120x1440 2",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x1440/Glowing_Flower_Series_5120x1440_2.webp",
+    "full": "images/5120x1440/Glowing_Flower_Series_5120x1440_2.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "flowers",
+      "rainbow",
+      "stars",
+      "night",
+      "space",
+      "glowing",
+      "fantasy",
+      "nature"
+    ],
+    "title_keywords": [
+      "glowing",
+      "flower",
+      "series"
+    ],
+    "description": "A vibrant arch of glowing, rainbow-colored flowers stretches across a dark, star-filled night sky.",
+    "ai_probable": true
+  },
+  {
+    "title": "Glowing Flower Series 5120x1440 3",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x1440/Glowing_Flower_Series_5120x1440_3.webp",
+    "full": "images/5120x1440/Glowing_Flower_Series_5120x1440_3.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "flowers",
+      "pixel art",
+      "glowing",
+      "neon",
+      "colorful",
+      "plants",
+      "digital art",
+      "retro"
+    ],
+    "title_keywords": [
+      "glowing",
+      "flower",
+      "series"
+    ],
+    "description": "A horizontal arrangement of glowing, colorful pixel art flowers against a textured grey background.",
+    "ai_probable": false
+  },
+  {
+    "title": "Glowing Flower Series 5120x1440 4",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x1440/Glowing_Flower_Series_5120x1440_4.webp",
+    "full": "images/5120x1440/Glowing_Flower_Series_5120x1440_4.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "flowers",
+      "glowing",
+      "rainbow",
+      "neon",
+      "nature",
+      "night",
+      "colorful",
+      "fantasy"
+    ],
+    "title_keywords": [
+      "glowing",
+      "flower",
+      "series"
+    ],
+    "description": "A field of vibrant, glowing flowers displaying a complete spectrum of rainbow colors against a dark night background.",
+    "ai_probable": true
+  },
+  {
+    "title": "Glowing Flower Series 5120x1440 5",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x1440/Glowing_Flower_Series_5120x1440_5.webp",
+    "full": "images/5120x1440/Glowing_Flower_Series_5120x1440_5.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "flowers",
+      "neon",
+      "rainbow",
+      "glow",
+      "colorful",
+      "dark",
+      "illustration",
+      "nature"
+    ],
+    "title_keywords": [
+      "glowing",
+      "flower",
+      "series"
+    ],
+    "description": "A vibrant rainbow gradient of glowing neon flowers blooms against a dark, textured background.",
+    "ai_probable": true
+  },
+  {
+    "title": "Glowing Flower Series 5120x1440 6",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x1440/Glowing_Flower_Series_5120x1440_6.webp",
+    "full": "images/5120x1440/Glowing_Flower_Series_5120x1440_6.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "flowers",
+      "neon",
+      "glowing",
+      "pixel art",
+      "floral",
+      "dark",
+      "colorful",
+      "wallpaper"
+    ],
+    "title_keywords": [
+      "glowing",
+      "flower",
+      "series"
+    ],
+    "description": "A vibrant assortment of glowing neon flowers blooms against a dark textured background.",
+    "ai_probable": false
+  },
+  {
+    "title": "Glowing Flower Series 5120x1440 7",
+    "author": "Cbo305",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x1440/Glowing_Flower_Series_5120x1440_7.webp",
+    "full": "images/5120x1440/Glowing_Flower_Series_5120x1440_7.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "flowers",
+      "rainbow",
+      "gradient",
+      "colorful",
+      "glowing",
+      "lights",
+      "nature",
+      "flora"
+    ],
+    "title_keywords": [
+      "glowing",
+      "flower",
+      "series"
+    ],
+    "description": "A horizontal arrangement of vibrant flowers illuminated with a rainbow color gradient across their petals.",
+    "ai_probable": false
+  },
+  {
     "title": "Goku Forms",
     "author": "Unknown",
     "resolution": "5120x1440",
@@ -99926,6 +100195,32 @@
     ],
     "description": "An abstract fractal image featuring a symmetrical, intricate design resembling a mask or stylized face with earthy tones against a dark background.",
     "ai_probable": true
+  },
+  {
+    "title": "Apophysis Flame 5120x2160 alt2",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/5120x2160/Apophysis_Flame_5120x2160_alt2.webp",
+    "full": "images/5120x2160/Apophysis_Flame_5120x2160_alt2.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "fractal",
+      "abstract",
+      "geometric",
+      "art",
+      "colorful",
+      "digital"
+    ],
+    "title_keywords": [
+      "apophysis",
+      "flame",
+      "alt2"
+    ],
+    "description": "An abstract fractal artwork featuring interconnected colorful geometric forms on a light background.",
+    "ai_probable": false
   },
   {
     "title": "Approach Storm by Martin Johnson Heade",
@@ -123516,6 +123811,35 @@
       "pack"
     ],
     "description": "A vibrant abstract image features blue and orange ink swirling and dissolving in water against a dark background.",
+    "ai_probable": false
+  },
+  {
+    "title": "7680x2160 Roman Space Telescope Image Drop 0",
+    "author": "ChrisAplin",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_0.webp",
+    "full": "images/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_0.jpg",
+    "flair": "Space",
+    "ai": false,
+    "keywords": [
+      "space",
+      "stars",
+      "galaxies",
+      "universe",
+      "cosmos",
+      "astronomy",
+      "night sky"
+    ],
+    "title_keywords": [
+      "roman",
+      "space",
+      "telescope",
+      "image",
+      "drop"
+    ],
+    "description": "A vast expanse of deep space filled with countless glowing stars, distant galaxies, and celestial bodies.",
     "ai_probable": false
   },
   {
