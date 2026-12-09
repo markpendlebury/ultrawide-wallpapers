@@ -2624,14 +2624,24 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_5.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "painting",
+      "arctic",
+      "iceberg",
+      "sunset",
+      "ocean",
+      "boat",
+      "nature",
+      "vintage",
+      "landscape"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "A classic oil painting depicting a small boat navigating icy waters near massive blue icebergs under a soft sunset.",
     "ai_probable": false
   },
   {
@@ -2644,14 +2654,24 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_6.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "castle",
+      "medieval",
+      "architecture",
+      "sketch",
+      "drawing",
+      "snow",
+      "winter",
+      "fantasy",
+      "monochrome"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "A sketch-style monochrome depiction of a majestic medieval castle standing in a snowy landscape.",
     "ai_probable": false
   },
   {
@@ -2664,14 +2684,22 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_7.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "mountain",
+      "snow",
+      "painting",
+      "impressionism",
+      "pointillism",
+      "nature",
+      "landscape"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "A painting of a snow-capped mountain peak rendered in an impressionistic pointillist style.",
     "ai_probable": false
   },
   {
@@ -2684,14 +2712,23 @@
     "full": "images/2560x1096/Winter_Art_Dump___75_images_21_9_2560x1080_8.png",
     "flair": "Art",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "forest",
+      "winter",
+      "snow",
+      "painting",
+      "trees",
+      "nature",
+      "landscape",
+      "art"
+    ],
     "title_keywords": [
       "winter",
       "art",
       "dump",
       "images"
     ],
-    "description": "",
+    "description": "An oil painting of a quiet, snow-covered forest with tall dark tree trunks casting long shadows across the ground.",
     "ai_probable": false
   },
   {
@@ -61116,9 +61153,21 @@
     "full": "images/3440x1440/halloween_fun_3440x1440_7.jpg",
     "flair": "",
     "ai": false,
-    "keywords": [],
-    "title_keywords": [],
-    "description": "",
+    "keywords": [
+      "horror",
+      "creature",
+      "dark",
+      "fantasy",
+      "mystery",
+      "red eyes",
+      "creepy",
+      "digital art"
+    ],
+    "title_keywords": [
+      "halloween",
+      "fun"
+    ],
+    "description": "A pale, dark-haired figure with glowing red eyes kneels in a dimly lit, shadowy room with a red light source in the background.",
     "ai_probable": false
   },
   {
@@ -123840,6 +123889,152 @@
       "drop"
     ],
     "description": "A vast expanse of deep space filled with countless glowing stars, distant galaxies, and celestial bodies.",
+    "ai_probable": false
+  },
+  {
+    "title": "7680x2160 Roman Space Telescope Image Drop 1",
+    "author": "ChrisAplin",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_1.webp",
+    "full": "images/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_1.jpg",
+    "flair": "Space",
+    "ai": false,
+    "keywords": [
+      "space",
+      "stars",
+      "nebula",
+      "galaxy",
+      "cosmos",
+      "astronomy",
+      "universe"
+    ],
+    "title_keywords": [
+      "roman",
+      "space",
+      "telescope",
+      "image",
+      "drop"
+    ],
+    "description": "A dense starfield and colorful cosmic nebula captured in deep space.",
+    "ai_probable": false
+  },
+  {
+    "title": "7680x2160 Roman Space Telescope Image Drop 2",
+    "author": "ChrisAplin",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_2.webp",
+    "full": "images/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_2.jpg",
+    "flair": "Space",
+    "ai": false,
+    "keywords": [
+      "space",
+      "nebula",
+      "stars",
+      "galaxy",
+      "cosmos",
+      "universe",
+      "astronomy",
+      "science"
+    ],
+    "title_keywords": [
+      "roman",
+      "space",
+      "telescope",
+      "image",
+      "drop"
+    ],
+    "description": "A breathtaking cosmic view showcasing a vibrant nebula filled with glowing gas clouds and countless distant stars.",
+    "ai_probable": false
+  },
+  {
+    "title": "7680x2160 Roman Space Telescope Image Drop 3",
+    "author": "ChrisAplin",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_3.webp",
+    "full": "images/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_3.jpg",
+    "flair": "Space",
+    "ai": false,
+    "keywords": [
+      "space",
+      "galaxy",
+      "stars",
+      "universe",
+      "nebula",
+      "astronomy",
+      "cosmos"
+    ],
+    "title_keywords": [
+      "roman",
+      "space",
+      "telescope",
+      "image",
+      "drop"
+    ],
+    "description": "A deep space view of a galaxy cluster with glowing nebulae and countless distant stars.",
+    "ai_probable": false
+  },
+  {
+    "title": "7680x2160 Roman Space Telescope Image Drop 4",
+    "author": "ChrisAplin",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_4.webp",
+    "full": "images/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_4.jpg",
+    "flair": "Space",
+    "ai": false,
+    "keywords": [
+      "space",
+      "astronomy",
+      "stars",
+      "nebula",
+      "galaxy",
+      "universe",
+      "cosmos"
+    ],
+    "title_keywords": [
+      "roman",
+      "space",
+      "telescope",
+      "image",
+      "drop"
+    ],
+    "description": "A dense starfield and dark cosmic dust clouds filling a wide banner view of the galaxy.",
+    "ai_probable": false
+  },
+  {
+    "title": "7680x2160 Roman Space Telescope Image Drop 5",
+    "author": "ChrisAplin",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-08",
+    "thumb": "thumbs/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_5.webp",
+    "full": "images/7680x2160/7680x2160_Roman_Space_Telescope_Image_Drop_5.jpg",
+    "flair": "Space",
+    "ai": false,
+    "keywords": [
+      "space",
+      "nebula",
+      "stars",
+      "universe",
+      "galaxy",
+      "astronomy",
+      "cosmos"
+    ],
+    "title_keywords": [
+      "roman",
+      "space",
+      "telescope",
+      "image",
+      "drop"
+    ],
+    "description": "A wide-angle deep space astrophotography capture of the Orion Nebula glowing with vibrant cosmic dust and scattered stars.",
     "ai_probable": false
   },
   {
