@@ -1829,6 +1829,34 @@
     "ai_probable": false
   },
   {
+    "title": "Living High in the Sky",
+    "author": "Tzorben",
+    "resolution": "2560x1080",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-09",
+    "thumb": "thumbs/2560x1080/Living_High_in_the_Sky_2560x1080.webp",
+    "full": "images/2560x1080/Living_High_in_the_Sky_2560x1080.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "futuristic",
+      "building",
+      "architecture",
+      "fog",
+      "pink",
+      "nature",
+      "scifi",
+      "artwork"
+    ],
+    "title_keywords": [
+      "living",
+      "high",
+      "sky"
+    ],
+    "description": "A futuristic multi-tiered building overgrown with vegetation emerges from a misty pink-toned horizon.",
+    "ai_probable": true
+  },
+  {
     "title": "Pentiment Dance Macabre 2560x1080  3440x1440 0",
     "author": "Unknown",
     "resolution": "2560x1080",
@@ -65468,9 +65496,21 @@
     "full": "images/3840x1080/Dump_Mix_1_3840x1080_10.jpg",
     "flair": "",
     "ai": false,
-    "keywords": [],
-    "title_keywords": [],
-    "description": "",
+    "keywords": [
+      "painting",
+      "renaissance",
+      "art",
+      "history",
+      "philosophy",
+      "fresco",
+      "classic",
+      "architecture"
+    ],
+    "title_keywords": [
+      "dump",
+      "mix"
+    ],
+    "description": "A classic Renaissance fresco depicting a large assembly of classical philosophers and scientists gathered in an architectural hall.",
     "ai_probable": false
   },
   {
@@ -69809,9 +69849,22 @@
     "full": "images/3840x1080/Nature_Mix_Vol_1_3840x1080_8.jpg",
     "flair": "",
     "ai": false,
-    "keywords": [],
-    "title_keywords": [],
-    "description": "",
+    "keywords": [
+      "desert",
+      "sand",
+      "dunes",
+      "night",
+      "stars",
+      "landscape",
+      "nature",
+      "panoramic"
+    ],
+    "title_keywords": [
+      "nature",
+      "mix",
+      "vol"
+    ],
+    "description": "A panoramic nighttime view of golden sand dunes under a clear blue starlit sky.",
     "ai_probable": false
   },
   {
@@ -83632,12 +83685,20 @@
     "full": "images/5120x1440/Before_the_Maker_5120x1440.png",
     "flair": "AI",
     "ai": true,
-    "keywords": [],
+    "keywords": [
+      "dune",
+      "sandworm",
+      "desert",
+      "scifi",
+      "monster",
+      "epic",
+      "cinematic"
+    ],
     "title_keywords": [
       "before",
       "maker"
     ],
-    "description": "",
+    "description": "A lone figure stands in a vast desert facing a colossal sandworm emerging from the sand.",
     "ai_probable": false
   },
   {
@@ -98445,14 +98506,23 @@
     "full": "images/5120x1440/Where_Worlds_Meet_5120x1440.png",
     "flair": "AI",
     "ai": true,
-    "keywords": [],
+    "keywords": [
+      "cave",
+      "fantasy",
+      "landscape",
+      "nature",
+      "mountain",
+      "panorama",
+      "illustration",
+      "surreal"
+    ],
     "title_keywords": [
       "where",
       "worlds",
       "meet"
     ],
-    "description": "",
-    "ai_probable": false
+    "description": "A panoramic illustration shows a vast underground cavern system with five large arched openings revealing different biomes including a desert, forest, aurora borealis, snowy mountain, and sunset ocean view.",
+    "ai_probable": true
   },
   {
     "title": "Whispers of Seven",
@@ -102277,14 +102347,23 @@
     "full": "images/5120x2160/Fractal_Ser_Created_With_Quaternions_5120x2160.png",
     "flair": "Abstract",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "3d",
+      "abstract",
+      "architecture",
+      "minimalist",
+      "sculpture",
+      "curved",
+      "design",
+      "metallic"
+    ],
     "title_keywords": [
       "fractal",
       "ser",
       "created",
       "quaternions"
     ],
-    "description": "",
+    "description": "A close-up view of an intricate, curved dark metallic sculpture against a plain light background.",
     "ai_probable": false
   },
   {
