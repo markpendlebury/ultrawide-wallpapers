@@ -100258,6 +100258,65 @@
     "ai_probable": false
   },
   {
+    "title": "Alpine Sunset & Midnight Bayfront 5120x2160 21 9 0",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-11",
+    "thumb": "thumbs/5120x2160/Alpine_Sunset_&_Midnight_Bayfront_5120x2160_21_9_0.webp",
+    "full": "images/5120x2160/Alpine_Sunset_&_Midnight_Bayfront_5120x2160_21_9_0.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "sunset",
+      "mountain",
+      "lake",
+      "snow",
+      "architecture",
+      "nature",
+      "landscape",
+      "scenic"
+    ],
+    "title_keywords": [
+      "alpine",
+      "sunset",
+      "midnight",
+      "bayfront"
+    ],
+    "description": "A tranquil mountain lake reflecting a fiery sunset, framed by modern architecture and snowy peaks.",
+    "ai_probable": true
+  },
+  {
+    "title": "Alpine Sunset & Midnight Bayfront 5120x2160 21 9 1",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-11",
+    "thumb": "thumbs/5120x2160/Alpine_Sunset_&_Midnight_Bayfront_5120x2160_21_9_1.webp",
+    "full": "images/5120x2160/Alpine_Sunset_&_Midnight_Bayfront_5120x2160_21_9_1.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "architecture",
+      "night",
+      "cityscape",
+      "sea",
+      "luxury",
+      "modern",
+      "stars",
+      "water",
+      "reflection"
+    ],
+    "title_keywords": [
+      "alpine",
+      "sunset",
+      "midnight",
+      "bayfront"
+    ],
+    "description": "A luxurious modern house with glowing lights overlooks a calm sea and a distant glowing cityscape under a starry night sky.",
+    "ai_probable": false
+  },
+  {
     "title": "Apophysis Flame",
     "author": "Tzorben",
     "resolution": "5120x2160",
@@ -101881,6 +101940,35 @@
     "ai_probable": false
   },
   {
+    "title": "Escape Time Fractal with Quaternions",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-11",
+    "thumb": "thumbs/5120x2160/Escape_Time_Fractal_with_Quaternions_5120x2160.webp",
+    "full": "images/5120x2160/Escape_Time_Fractal_with_Quaternions_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "abstract",
+      "gold",
+      "ribbons",
+      "minimalist",
+      "3d",
+      "swirl",
+      "art",
+      "modern"
+    ],
+    "title_keywords": [
+      "escape",
+      "time",
+      "fractal",
+      "quaternions"
+    ],
+    "description": "A minimalist abstract wallpaper featuring swirling golden ribbons and strands against a light background.",
+    "ai_probable": true
+  },
+  {
     "title": "Ethereal Currents",
     "author": "OmegaProcess",
     "resolution": "5120x2160",
@@ -102406,13 +102494,22 @@
     "full": "images/5120x2160/Fractal_Set___CubicFN_5120x2160.png",
     "flair": "Abstract",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "fractal",
+      "abstract",
+      "purple",
+      "blue",
+      "swirl",
+      "wave",
+      "digital art",
+      "pattern"
+    ],
     "title_keywords": [
       "fractal",
       "set",
       "cubicfn"
     ],
-    "description": "",
+    "description": "An abstract digital fractal wallpaper featuring flowing purple and blue waves with intricate spiral details.",
     "ai_probable": false
   },
   {
@@ -102485,14 +102582,23 @@
     "full": "images/5120x2160/Fractal_Set_with_Quaternions_5120x2160_alt.png",
     "flair": "Abstract",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "abstract",
+      "fluid",
+      "glossy",
+      "red",
+      "black",
+      "3d",
+      "minimalist",
+      "dark"
+    ],
     "title_keywords": [
       "fractal",
       "set",
       "quaternions",
       "alt"
     ],
-    "description": "",
+    "description": "A close-up abstract composition features glossy, reflective red and black forms flowing against a dark background.",
     "ai_probable": false
   },
   {
@@ -102505,13 +102611,22 @@
     "full": "images/5120x2160/Fractal___Simple_Julia_5120x2160.png",
     "flair": "Abstract",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "fractal",
+      "abstract",
+      "math",
+      "recursive",
+      "geometry",
+      "pattern",
+      "dark",
+      "green"
+    ],
     "title_keywords": [
       "fractal",
       "simple",
       "julia"
     ],
-    "description": "",
+    "description": "A complex fractal pattern featuring recursive green spheres and intricate swirls set against a dark background.",
     "ai_probable": false
   },
   {
@@ -105163,14 +105278,23 @@
     "full": "images/5120x2160/Mandelbrot_Fractal_in_Inverted_Plane_5120x2160.png",
     "flair": "Abstract",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "fractal",
+      "abstract",
+      "symmetrical",
+      "green",
+      "yellow",
+      "pattern",
+      "digital art",
+      "geometry"
+    ],
     "title_keywords": [
       "mandelbrot",
       "fractal",
       "inverted",
       "plane"
     ],
-    "description": "",
+    "description": "A complex, symmetrical fractal pattern resembles a stylized leaf or teardrop shape in shades of green, yellow, and red against a soft gradient background.",
     "ai_probable": false
   },
   {
@@ -122800,14 +122924,22 @@
     "full": "images/6880x2880/Alien_Worlds_III_by_dpcdpc11_5120x2880.png",
     "flair": "Space",
     "ai": false,
-    "keywords": [],
+    "keywords": [
+      "planet",
+      "space",
+      "miniature",
+      "globe",
+      "minimalist",
+      "illustration",
+      "fantasy"
+    ],
     "title_keywords": [
       "alien",
       "worlds",
       "iii",
       "dpcdpc11"
     ],
-    "description": "",
+    "description": "A stylized miniature planet floating in a moody, muted space setting with faint moons and clouds.",
     "ai_probable": false
   },
   {
@@ -125677,6 +125809,35 @@
       "screens"
     ],
     "description": "A panoramic traditional Japanese painting depicts a blossoming spring landscape with buildings, bridges, and figures.",
+    "ai_probable": false
+  },
+  {
+    "title": "Christmas Lights RVA",
+    "author": "DigDistinct8299",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-11",
+    "thumb": "thumbs/7680x2160/Christmas_Lights_RVA_7680x2160.webp",
+    "full": "images/7680x2160/Christmas_Lights_RVA_7680x2160.jpg",
+    "flair": "Photography",
+    "ai": false,
+    "keywords": [
+      "lights",
+      "lake",
+      "reflection",
+      "night",
+      "park",
+      "panorama",
+      "landscape",
+      "illumination",
+      "holiday"
+    ],
+    "title_keywords": [
+      "christmas",
+      "lights",
+      "rva"
+    ],
+    "description": "A panoramic nighttime view of a park illuminated with vibrant blue and pink holiday lights, creating symmetrical reflections across a calm lake.",
     "ai_probable": false
   },
   {
