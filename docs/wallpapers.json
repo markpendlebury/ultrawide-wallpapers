@@ -102426,6 +102426,35 @@
     "ai_probable": true
   },
   {
+    "title": "Fractal Explorer Twister Weed",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-12",
+    "thumb": "thumbs/5120x2160/Fractal_Explorer_Twister_Weed_5120x2160.webp",
+    "full": "images/5120x2160/Fractal_Explorer_Twister_Weed_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "abstract",
+      "fractal",
+      "digital",
+      "colorful",
+      "ribbons",
+      "blue",
+      "surreal",
+      "art"
+    ],
+    "title_keywords": [
+      "fractal",
+      "explorer",
+      "twister",
+      "weed"
+    ],
+    "description": "An abstract digital landscape featuring swirling colorful ribbons and geometric fractal formations against a vibrant blue background.",
+    "ai_probable": false
+  },
+  {
     "title": "Fractal Ser Created With Quaternions",
     "author": "Tzorben",
     "resolution": "5120x2160",
@@ -184362,6 +184391,36 @@
     ],
     "description": "A tall lighthouse stands on a rocky coastline, illuminated at night under a starry sky with a bright milky way, as waves crash against the shore and several small flying objects hover nearby.",
     "ai_probable": true
+  },
+  {
+    "title": "Soy Bean Field in Fall RVA",
+    "author": "DigDistinct8299",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-12",
+    "thumb": "thumbs/7680x2160/Soy_Bean_Field_in_Fall_RVA_7680x2160.webp",
+    "full": "images/7680x2160/Soy_Bean_Field_in_Fall_RVA_7680x2160.jpg",
+    "flair": "Photography",
+    "ai": false,
+    "keywords": [
+      "field",
+      "panoramic",
+      "agriculture",
+      "nature",
+      "landscape",
+      "sky",
+      "crops",
+      "farm"
+    ],
+    "title_keywords": [
+      "soy",
+      "bean",
+      "field",
+      "fall",
+      "rva"
+    ],
+    "description": "A panoramic view of a wide agricultural field under a clear blue sky, bordered by a distant treeline.",
+    "ai_probable": false
   },
   {
     "title": "Space 32 9  7680x2160 0",
