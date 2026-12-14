@@ -5854,6 +5854,35 @@
     "ai_probable": false
   },
   {
+    "title": "NGRST wallpaper series Fornax A",
+    "author": "soljakid",
+    "resolution": "3439x1439",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-13",
+    "thumb": "thumbs/3439x1439/NGRST_wallpaper_series_Fornax_A_3440X1440.webp",
+    "full": "images/3439x1439/NGRST_wallpaper_series_Fornax_A_3440X1440.png",
+    "flair": "Space",
+    "ai": false,
+    "keywords": [
+      "space",
+      "astronomy",
+      "galaxy",
+      "stars",
+      "universe",
+      "cosmos",
+      "nebula",
+      "astrophotography"
+    ],
+    "title_keywords": [
+      "ngrst",
+      "wallpaper",
+      "series",
+      "fornax"
+    ],
+    "description": "A deep space view showcasing distant galaxies and countless stars scattered across the dark cosmos.",
+    "ai_probable": false
+  },
+  {
     "title": "Night Time Drive",
     "author": "Unknown",
     "resolution": "3439x1440",
@@ -102315,6 +102344,60 @@
     "ai_probable": false
   },
   {
+    "title": "Fjordside Path 5120x2160 0",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-13",
+    "thumb": "thumbs/5120x2160/Fjordside_Path_5120x2160_0.webp",
+    "full": "images/5120x2160/Fjordside_Path_5120x2160_0.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "mountain",
+      "lake",
+      "waterfall",
+      "nature",
+      "sunset",
+      "pathway",
+      "landscape",
+      "scenic"
+    ],
+    "title_keywords": [
+      "fjordside",
+      "path"
+    ],
+    "description": "A stone pathway lined with glowing lanterns winds alongside a tranquil fjord flanked by majestic snow-capped mountains and a cascading waterfall under a dramatic sunset sky.",
+    "ai_probable": true
+  },
+  {
+    "title": "Fjordside Path 5120x2160 1",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-13",
+    "thumb": "thumbs/5120x2160/Fjordside_Path_5120x2160_1.webp",
+    "full": "images/5120x2160/Fjordside_Path_5120x2160_1.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "nature",
+      "mountain",
+      "lake",
+      "sunset",
+      "waterfall",
+      "landscape",
+      "path",
+      "scenic"
+    ],
+    "title_keywords": [
+      "fjordside",
+      "path"
+    ],
+    "description": "A tranquil lantern-lit path winds along a calm fjord surrounded by majestic snow-capped mountains and a vibrant sunset sky.",
+    "ai_probable": false
+  },
+  {
     "title": "Floral Radiance",
     "author": "Unknown",
     "resolution": "5120x2160",
@@ -102424,6 +102507,34 @@
     ],
     "description": "An abstract image featuring a central circle with distorted squares in shades of green, gold, and white, set against a teal background with subtle wavy lines.",
     "ai_probable": true
+  },
+  {
+    "title": "Fractal Explorer Trotsky Eyes",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-13",
+    "thumb": "thumbs/5120x2160/Fractal_Explorer_Trotsky_Eyes_5120x2160.webp",
+    "full": "images/5120x2160/Fractal_Explorer_Trotsky_Eyes_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "abstract",
+      "minimalist",
+      "heart",
+      "sphere",
+      "digital art",
+      "geometry",
+      "symbol"
+    ],
+    "title_keywords": [
+      "fractal",
+      "explorer",
+      "trotsky",
+      "eyes"
+    ],
+    "description": "A minimalist abstract digital graphic features a glowing red heart shape suspended above a blue spherical form against a muted brownish background.",
+    "ai_probable": false
   },
   {
     "title": "Fractal Explorer Twister Weed",
