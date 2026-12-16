@@ -101998,6 +101998,36 @@
     "ai_probable": true
   },
   {
+    "title": "Escape time fractal Simple Julia",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-14",
+    "thumb": "thumbs/5120x2160/Escape_time_fractal_Simple_Julia_5120x2160.webp",
+    "full": "images/5120x2160/Escape_time_fractal_Simple_Julia_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "fractal",
+      "abstract",
+      "spiral",
+      "red",
+      "space",
+      "stars",
+      "mathematical",
+      "pattern"
+    ],
+    "title_keywords": [
+      "escape",
+      "time",
+      "fractal",
+      "simple",
+      "julia"
+    ],
+    "description": "A complex red and white fractal design floats against a dark starry background.",
+    "ai_probable": false
+  },
+  {
     "title": "Ethereal Currents",
     "author": "OmegaProcess",
     "resolution": "5120x2160",
@@ -123610,6 +123640,33 @@
     ],
     "description": "A dark fantasy landscape featuring two glowing purple trees reflecting in water under a crescent moon and starry sky.",
     "ai_probable": false
+  },
+  {
+    "title": "Thristle    OC by SusManufactory",
+    "author": "Sinusidal",
+    "resolution": "6880x2880",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-14",
+    "thumb": "thumbs/6880x2880/Thristle____OC_by_SusManufactory_6880x2880.webp",
+    "full": "images/6880x2880/Thristle____OC_by_SusManufactory_6880x2880.jpg",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "creature",
+      "abstract",
+      "3d",
+      "spikes",
+      "bioluminescence",
+      "dark",
+      "glow",
+      "art"
+    ],
+    "title_keywords": [
+      "thristle",
+      "susmanufactory"
+    ],
+    "description": "A detailed 3D rendering of a spherical sea urchin-like creature with glowing green and blue spikes against a black background.",
+    "ai_probable": true
   },
   {
     "title": "Twisties   OC by SusManufactory",
@@ -186153,6 +186210,171 @@
       "tetris"
     ],
     "description": "A dark, grid-lined background features a vibrant array of short, colorful vertical bars resembling a sound equalizer or data visualization.",
+    "ai_probable": false
+  },
+  {
+    "title": "The Dark Keeps 32 9  7680x2160  OLED 14",
+    "author": "yofsh",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-14",
+    "thumb": "thumbs/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_14.webp",
+    "full": "images/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_14.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "watchtower",
+      "searchlight",
+      "dark",
+      "dystopia",
+      "monochrome",
+      "moody",
+      "fence",
+      "night"
+    ],
+    "title_keywords": [
+      "dark",
+      "keeps",
+      "oled"
+    ],
+    "description": "A dark, moody black and white scene depicts a solitary watchtower casting a bright beam of light across a grim, barbed-wire-enclosed area.",
+    "ai_probable": false
+  },
+  {
+    "title": "The Dark Keeps 32 9  7680x2160  OLED 15",
+    "author": "yofsh",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-14",
+    "thumb": "thumbs/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_15.webp",
+    "full": "images/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_15.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "fire",
+      "wildfire",
+      "mountain",
+      "night",
+      "dark",
+      "nature",
+      "landscape",
+      "orange"
+    ],
+    "title_keywords": [
+      "dark",
+      "keeps",
+      "oled"
+    ],
+    "description": "A dramatic nighttime landscape shows a distant ridge engulfed in bright orange flames under a dark sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "The Dark Keeps 32 9  7680x2160  OLED 16",
+    "author": "yofsh",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-14",
+    "thumb": "thumbs/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_16.webp",
+    "full": "images/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_16.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "night",
+      "town",
+      "water tower",
+      "industrial",
+      "lights",
+      "dark",
+      "scenic"
+    ],
+    "title_keywords": [
+      "dark",
+      "keeps",
+      "oled"
+    ],
+    "description": "A nighttime scene of a rural town featuring a lit-up water tower and distant industrial glow.",
+    "ai_probable": false
+  },
+  {
+    "title": "The Dark Keeps 32 9  7680x2160  OLED 17",
+    "author": "yofsh",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-14",
+    "thumb": "thumbs/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_17.webp",
+    "full": "images/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_17.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "car",
+      "road",
+      "night",
+      "dark",
+      "stars",
+      "minimalist",
+      "landscape"
+    ],
+    "title_keywords": [
+      "dark",
+      "keeps",
+      "oled"
+    ],
+    "description": "A single car drives along a dark, winding country road at night, illuminated only by its headlights under a starry sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "The Dark Keeps 32 9  7680x2160  OLED 18",
+    "author": "yofsh",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-14",
+    "thumb": "thumbs/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_18.webp",
+    "full": "images/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_18.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "stadium",
+      "sports",
+      "night",
+      "dark",
+      "floodlight",
+      "arena",
+      "minimalist",
+      "atmosphere"
+    ],
+    "title_keywords": [
+      "dark",
+      "keeps",
+      "oled"
+    ],
+    "description": "A wide-angle view of a dark, empty stadium illuminated by a single bright floodlight cutting through the night.",
+    "ai_probable": false
+  },
+  {
+    "title": "The Dark Keeps 32 9  7680x2160  OLED 19",
+    "author": "yofsh",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-14",
+    "thumb": "thumbs/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_19.webp",
+    "full": "images/7680x2160/The_Dark_Keeps_32_9__7680x2160__OLED_19.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "space",
+      "black hole",
+      "astronomy",
+      "universe",
+      "scifi",
+      "stars",
+      "accretion disk"
+    ],
+    "title_keywords": [
+      "dark",
+      "keeps",
+      "oled"
+    ],
+    "description": "A cinematic shot of a glowing black hole with an accretion disk set against the darkness of space.",
     "ai_probable": false
   },
   {
