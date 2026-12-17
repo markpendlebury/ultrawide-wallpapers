@@ -18590,6 +18590,33 @@
     "ai_probable": false
   },
   {
+    "title": "Do more Glass",
+    "author": "MrOdysseyBR",
+    "resolution": "3440x1440",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-16",
+    "thumb": "thumbs/3440x1440/Do_more_Glass__3440x1440.webp",
+    "full": "images/3440x1440/Do_more_Glass__3440x1440.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "typography",
+      "abstract",
+      "minimalist",
+      "dark",
+      "motivational",
+      "metallic",
+      "3d",
+      "text"
+    ],
+    "title_keywords": [
+      "more",
+      "glass"
+    ],
+    "description": "A dark abstract background featuring large metallic curved shapes and the bold white text DO MORE.",
+    "ai_probable": false
+  },
+  {
     "title": "Dolomite Clouds",
     "author": "Unknown",
     "resolution": "3440x1440",
@@ -91822,6 +91849,35 @@
     "ai_probable": true
   },
   {
+    "title": "MM93 championship winning race",
+    "author": "Veteq102",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-16",
+    "thumb": "thumbs/5120x1440/MM93_championship_winning_race_5120x1440.webp",
+    "full": "images/5120x1440/MM93_championship_winning_race_5120x1440.png",
+    "flair": "32:9",
+    "ai": false,
+    "keywords": [
+      "crowd",
+      "fans",
+      "flags",
+      "red",
+      "smoke",
+      "stadium",
+      "sports",
+      "celebration"
+    ],
+    "title_keywords": [
+      "mm93",
+      "championship",
+      "winning",
+      "race"
+    ],
+    "description": "A massive crowd of cheering sports fans waving red flags and surrounded by pink smoke in a stadium.",
+    "ai_probable": false
+  },
+  {
     "title": "Marvel Rivals Art",
     "author": "Unknown",
     "resolution": "5120x1440",
@@ -102769,6 +102825,33 @@
       "alt"
     ],
     "description": "A close-up abstract composition features glossy, reflective red and black forms flowing against a dark background.",
+    "ai_probable": false
+  },
+  {
+    "title": "Fractal Spider",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-16",
+    "thumb": "thumbs/5120x2160/Fractal_Spider__5120x2160.webp",
+    "full": "images/5120x2160/Fractal_Spider__5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "fractal",
+      "abstract",
+      "geometric",
+      "pattern",
+      "swirl",
+      "digital",
+      "spheres",
+      "cream"
+    ],
+    "title_keywords": [
+      "fractal",
+      "spider"
+    ],
+    "description": "A complex digital fractal pattern featuring swirling cream-colored waves and dual spheres with intricate striped textures.",
     "ai_probable": false
   },
   {
