@@ -102595,6 +102595,34 @@
     "ai_probable": true
   },
   {
+    "title": "Fractal Explorer SinCos",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-17",
+    "thumb": "thumbs/5120x2160/Fractal_Explorer_SinCos_5120x2160.webp",
+    "full": "images/5120x2160/Fractal_Explorer_SinCos_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "fractal",
+      "abstract",
+      "digital",
+      "purple",
+      "orange",
+      "gradient",
+      "pattern",
+      "minimal"
+    ],
+    "title_keywords": [
+      "fractal",
+      "explorer",
+      "sincos"
+    ],
+    "description": "A digital abstract fractal featuring glowing orange and purple circular patterns against a gradient background.",
+    "ai_probable": true
+  },
+  {
     "title": "Fractal Explorer Trotsky Eyes",
     "author": "Tzorben",
     "resolution": "5120x2160",
