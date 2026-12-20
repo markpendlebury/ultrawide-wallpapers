@@ -854,6 +854,84 @@
     "ai_probable": false
   },
   {
+    "title": "Brutalism 3440x1440 1",
+    "author": "polocare1389",
+    "resolution": "1939x811",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-19",
+    "thumb": "thumbs/1939x811/Brutalism_3440x1440_1.webp",
+    "full": "images/1939x811/Brutalism_3440x1440_1.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "brutalism",
+      "architecture",
+      "building",
+      "city",
+      "urban",
+      "apartment",
+      "sunset",
+      "concrete"
+    ],
+    "title_keywords": [
+      "brutalism"
+    ],
+    "description": "A row of massive, stepped brutalist apartment buildings stands amidst trees under a soft, golden morning light.",
+    "ai_probable": false
+  },
+  {
+    "title": "Brutalism 3440x1440 3",
+    "author": "polocare1389",
+    "resolution": "1939x811",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-19",
+    "thumb": "thumbs/1939x811/Brutalism_3440x1440_3.webp",
+    "full": "images/1939x811/Brutalism_3440x1440_3.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "brutalism",
+      "cityscape",
+      "architecture",
+      "autumn",
+      "sunset",
+      "urban",
+      "fog",
+      "building"
+    ],
+    "title_keywords": [
+      "brutalism"
+    ],
+    "description": "A row of brutalist apartment blocks recedes into a hazy, warm sunset over autumn trees.",
+    "ai_probable": false
+  },
+  {
+    "title": "Brutalism 3440x1440 4",
+    "author": "polocare1389",
+    "resolution": "1939x811",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-19",
+    "thumb": "thumbs/1939x811/Brutalism_3440x1440_4.webp",
+    "full": "images/1939x811/Brutalism_3440x1440_4.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "brutalism",
+      "urban",
+      "architecture",
+      "basketball",
+      "autumn",
+      "evening",
+      "moody",
+      "rain"
+    ],
+    "title_keywords": [
+      "brutalism"
+    ],
+    "description": "A moody evening shot of brutalist apartment blocks overlooking a wet basketball court with autumn trees.",
+    "ai_probable": false
+  },
+  {
     "title": "Pazuzu God 32 9   5120 x 1440",
     "author": "Unknown",
     "resolution": "1952x544",
@@ -13031,6 +13109,57 @@
       "landscapes"
     ],
     "description": "A lone, windswept tree stands on a grassy hill under a blue sky with fluffy white clouds.",
+    "ai_probable": false
+  },
+  {
+    "title": "Brutalism 3440x1440 0",
+    "author": "polocare1389",
+    "resolution": "3440x1440",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-19",
+    "thumb": "thumbs/3440x1440/Brutalism_3440x1440_0.webp",
+    "full": "images/3440x1440/Brutalism_3440x1440_0.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "brutalism",
+      "monument",
+      "architecture",
+      "concrete",
+      "landscape",
+      "sunset",
+      "surreal",
+      "goth"
+    ],
+    "title_keywords": [
+      "brutalism"
+    ],
+    "description": "A colossal brutalist monument stands on a misty hill under a dark sky with a glowing red sun.",
+    "ai_probable": false
+  },
+  {
+    "title": "Brutalism 3440x1440 2",
+    "author": "polocare1389",
+    "resolution": "3440x1440",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-19",
+    "thumb": "thumbs/3440x1440/Brutalism_3440x1440_2.webp",
+    "full": "images/3440x1440/Brutalism_3440x1440_2.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "brutalism",
+      "architecture",
+      "winter",
+      "snow",
+      "city",
+      "retro",
+      "painting"
+    ],
+    "title_keywords": [
+      "brutalism"
+    ],
+    "description": "A snowy urban scene features a massive brutalist concrete building and a streetcar in a wintry atmosphere.",
     "ai_probable": false
   },
   {
@@ -106262,6 +106391,34 @@
       "mead"
     ],
     "description": "A retro-futuristic cityscape features large, elevated buildings connected by bridges, lush gardens, a sleek vehicle, and people strolling, all rendered in a painted style reminiscent of mid-century concept art.",
+    "ai_probable": false
+  },
+  {
+    "title": "Quaternion Fractal",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-19",
+    "thumb": "thumbs/5120x2160/Quaternion_Fractal_5120x2160.webp",
+    "full": "images/5120x2160/Quaternion_Fractal_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "abstract",
+      "3d",
+      "metallic",
+      "red",
+      "black",
+      "curves",
+      "minimalist",
+      "wallpaper",
+      "futuristic"
+    ],
+    "title_keywords": [
+      "quaternion",
+      "fractal"
+    ],
+    "description": "An abstract 3D render of glossy black and red intertwining metallic ribbons against a solid black background.",
     "ai_probable": false
   },
   {
