@@ -180504,10 +180504,301 @@
     "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_0.jpg",
     "flair": "",
     "ai": false,
-    "keywords": [],
-    "title_keywords": [],
-    "description": "",
-    "ai_probable": false
+    "keywords": [
+      "winter",
+      "map",
+      "miniature",
+      "snow",
+      "christmas",
+      "fantasy",
+      "deer",
+      "moon",
+      "village"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A miniature winter landscape map featuring a small glowing village, a deer, a glowing waterfall, and pinecones under a full moon.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 10",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_10.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_10.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "miniature",
+      "winter",
+      "village",
+      "christmas",
+      "map",
+      "fantasy",
+      "cozy",
+      "snow",
+      "warm"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A miniature winter village with glowing Hobbit-style houses and a Christmas tree rests on top of a vintage map.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 11",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_11.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_11.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "fantasy",
+      "map",
+      "miniature",
+      "architecture",
+      "mountains",
+      "glowing",
+      "adventure",
+      "magical",
+      "diorama"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A whimsical fantasy map comes to life with glowing architectural landmarks, miniature snowy mountains, and sparkling lights.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 12",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_12.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_12.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "dragon",
+      "christmas",
+      "cozy",
+      "fantasy",
+      "snow",
+      "winter",
+      "lair",
+      "dollhouse"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A cross-section view of a cozy, snow-covered dragon's lair decorated for Christmas, featuring multiple warm, glowing rooms inside.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 13",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_13.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_13.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "map",
+      "fantasy",
+      "miniature",
+      "magic",
+      "adventure",
+      "diorama",
+      "terrain",
+      "glow"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A top-down view of an intricate fantasy map with miniature terrain features, glowing structures, and magical elements.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 14",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_14.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_14.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "gingerbread",
+      "fantasy",
+      "map",
+      "christmas",
+      "candy",
+      "castle",
+      "winter",
+      "food",
+      "miniature"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A whimsical fantasy map crafted from gingerbread, featuring icing roads, candy cane landmarks, and a snowy mountain.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 15",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_15.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_15.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "map",
+      "viking",
+      "ship",
+      "fantasy",
+      "miniature",
+      "parchment",
+      "adventure",
+      "navigation",
+      "ocean"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A miniature wooden Viking ship sails across a detailed fantasy parchment map with mountains and oceans.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 16",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_16.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_16.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "fantasy",
+      "map",
+      "tabletop",
+      "snow",
+      "mountains",
+      "miniature",
+      "diorama",
+      "rpg",
+      "adventure"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A detailed tabletop fantasy RPG battle map featuring miniature snowy mountains, a glowing fortress, and a small train.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 17",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_17.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_17.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "christmas",
+      "space",
+      "diorama",
+      "rover",
+      "rocket",
+      "snowglobe",
+      "map",
+      "miniature",
+      "holiday"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A miniature diorama depicting a Christmas-themed space mission with a rover, rocket, domes, and a snowglobe tree on a map surface.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 18",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_18.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_18.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "castle",
+      "map",
+      "fantasy",
+      "gothic",
+      "graveyard",
+      "halloween",
+      "miniature",
+      "dark",
+      "candles"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A miniature gothic castle and graveyard sit atop an old parchment map illuminated by candlelight under a full moon.",
+    "ai_probable": true
+  },
+  {
+    "title": "My weekly drop 12 20 21 9 & 32 9  7680x2160 19",
+    "author": "shootthesound",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-20",
+    "thumb": "thumbs/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_19.webp",
+    "full": "images/7680x2160/My_weekly_drop_12_20_21_9_&_32_9__7680x2160_19.jpg",
+    "flair": "Dump",
+    "ai": false,
+    "keywords": [
+      "diorama",
+      "winter",
+      "map",
+      "lighthouse",
+      "village",
+      "miniature",
+      "cozy",
+      "model",
+      "snow"
+    ],
+    "title_keywords": [
+      "weekly",
+      "drop"
+    ],
+    "description": "A miniature diorama depicting a cozy winter coastal village built upon a vintage map with a glowing lighthouse.",
+    "ai_probable": true
   },
   {
     "title": "My weekly drop 12 21 21 9 & 32 9  7680x2160 0",
