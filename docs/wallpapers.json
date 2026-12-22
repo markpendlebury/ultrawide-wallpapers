@@ -100670,6 +100670,33 @@
     "ai_probable": false
   },
   {
+    "title": "Apophysis Flame 5120x2160 alt4",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-21",
+    "thumb": "thumbs/5120x2160/Apophysis_Flame_5120x2160_alt4.webp",
+    "full": "images/5120x2160/Apophysis_Flame_5120x2160_alt4.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "fractal",
+      "abstract",
+      "geometric",
+      "digital",
+      "art",
+      "pattern",
+      "surreal"
+    ],
+    "title_keywords": [
+      "apophysis",
+      "flame",
+      "alt4"
+    ],
+    "description": "A complex, abstract fractal artwork features intricate geometric shapes and glowing teal and red elements against a pale background.",
+    "ai_probable": true
+  },
+  {
     "title": "Approach Storm by Martin Johnson Heade",
     "author": "Unknown",
     "resolution": "5120x2160",
@@ -105909,6 +105936,167 @@
       "currents"
     ],
     "description": "A dark, abstract image features smooth, glossy black and dark blue swirling liquid or metallic forms with subtle highlights.",
+    "ai_probable": true
+  },
+  {
+    "title": "Mini Dump \ud83e\udd16\ud83d\udca9 5120x2160 21 9 0",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-21",
+    "thumb": "thumbs/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_0.webp",
+    "full": "images/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_0.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "architecture",
+      "futuristic",
+      "ocean",
+      "sea",
+      "building",
+      "cliff",
+      "modern",
+      "scenic"
+    ],
+    "title_keywords": [
+      "mini",
+      "dump"
+    ],
+    "description": "A futuristic white architectural structure stands on stilts in the ocean near a rocky coastal cliff formation.",
+    "ai_probable": true
+  },
+  {
+    "title": "Mini Dump \ud83e\udd16\ud83d\udca9 5120x2160 21 9 1",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-21",
+    "thumb": "thumbs/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_1.webp",
+    "full": "images/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_1.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "space",
+      "spaceship",
+      "futuristic",
+      "station",
+      "scifi",
+      "architecture",
+      "interior",
+      "cosmos"
+    ],
+    "title_keywords": [
+      "mini",
+      "dump"
+    ],
+    "description": "A futuristic observation deck overlooks a massive rotating space habitat and a sleek modular starship floating in the cosmos.",
+    "ai_probable": true
+  },
+  {
+    "title": "Mini Dump \ud83e\udd16\ud83d\udca9 5120x2160 21 9 2",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-21",
+    "thumb": "thumbs/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_2.webp",
+    "full": "images/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_2.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "modern",
+      "architecture",
+      "cityscape",
+      "night",
+      "luxury",
+      "water",
+      "mountains",
+      "scenic"
+    ],
+    "title_keywords": [
+      "mini",
+      "dump"
+    ],
+    "description": "A luxurious modern terrace overlooks a dark, calm body of water with a distant lit cityscape under a starry night sky.",
+    "ai_probable": true
+  },
+  {
+    "title": "Mini Dump \ud83e\udd16\ud83d\udca9 5120x2160 21 9 3",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-21",
+    "thumb": "thumbs/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_3.webp",
+    "full": "images/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_3.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "mountain",
+      "lake",
+      "sunset",
+      "architecture",
+      "nature",
+      "scenic",
+      "reflection",
+      "landscape"
+    ],
+    "title_keywords": [
+      "mini",
+      "dump"
+    ],
+    "description": "A tranquil mountain lake reflecting a vibrant sunset, viewed from modern glass architecture along the shore.",
+    "ai_probable": true
+  },
+  {
+    "title": "Mini Dump \ud83e\udd16\ud83d\udca9 5120x2160 21 9 4",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-21",
+    "thumb": "thumbs/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_4.webp",
+    "full": "images/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_4.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "mountain",
+      "lake",
+      "waterfall",
+      "sunset",
+      "nature",
+      "landscape",
+      "scenic"
+    ],
+    "title_keywords": [
+      "mini",
+      "dump"
+    ],
+    "description": "A glowing stone pathway winds along a serene lake surrounded by majestic snow-capped mountains and a dramatic sunset sky.",
+    "ai_probable": true
+  },
+  {
+    "title": "Mini Dump \ud83e\udd16\ud83d\udca9 5120x2160 21 9 5",
+    "author": "Dignified-Dingus",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-21",
+    "thumb": "thumbs/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_5.webp",
+    "full": "images/5120x2160/Mini_Dump_\ud83e\udd16\ud83d\udca9_5120x2160_21_9_5.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "mountain",
+      "lake",
+      "sunset",
+      "waterfall",
+      "nature",
+      "landscape",
+      "forest",
+      "lantern"
+    ],
+    "title_keywords": [
+      "mini",
+      "dump"
+    ],
+    "description": "A tranquil mountain lake at dusk features a glowing lantern-lit stone pathway along the forested shore and a waterfall cascading down the distant cliffs under a dramatic sunset sky.",
     "ai_probable": true
   },
   {
