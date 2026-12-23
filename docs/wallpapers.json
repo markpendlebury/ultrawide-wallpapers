@@ -63691,6 +63691,33 @@
     "ai_probable": false
   },
   {
+    "title": "Ralsei  Art by me  3440 x 1440",
+    "author": "Tea_Patriarch",
+    "resolution": "3443x1440",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-22",
+    "thumb": "thumbs/3443x1440/Ralsei__Art_by_me__3440_x_1440.webp",
+    "full": "images/3443x1440/Ralsei__Art_by_me__3440_x_1440.png",
+    "flair": "Art",
+    "ai": false,
+    "keywords": [
+      "fantasy",
+      "anime",
+      "wizard",
+      "magic",
+      "pink",
+      "furry",
+      "illustration",
+      "art"
+    ],
+    "title_keywords": [
+      "ralsei",
+      "art"
+    ],
+    "description": "A furry anime-style wizard holding a staff poses amidst a vivid pink and black landscape.",
+    "ai_probable": false
+  },
+  {
     "title": "IU",
     "author": "Unknown",
     "resolution": "3444x1400",
@@ -105817,6 +105844,34 @@
     ],
     "description": "A dark teal background with a bright light on the right, and two black rings and a silver-teal tear drop shape with intricate patterns in the center.",
     "ai_probable": true
+  },
+  {
+    "title": "Mandelbrot Set on Inverted Plane",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-22",
+    "thumb": "thumbs/5120x2160/Mandelbrot_Set_on_Inverted_Plane_5120x2160.webp",
+    "full": "images/5120x2160/Mandelbrot_Set_on_Inverted_Plane_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "fractal",
+      "abstract",
+      "pattern",
+      "digital art",
+      "geometry",
+      "surreal",
+      "colorful"
+    ],
+    "title_keywords": [
+      "mandelbrot",
+      "set",
+      "inverted",
+      "plane"
+    ],
+    "description": "A complex fractal art design featuring teardrop shapes and intricate patterns in shades of blue, red, and peach.",
+    "ai_probable": false
   },
   {
     "title": "Manhattan Bridge fromWashington Street",
