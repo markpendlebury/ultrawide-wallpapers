@@ -102833,6 +102833,33 @@
     "ai_probable": true
   },
   {
+    "title": "Fractal Explorer McKeown",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-23",
+    "thumb": "thumbs/5120x2160/Fractal_Explorer_McKeown_5120x2160.webp",
+    "full": "images/5120x2160/Fractal_Explorer_McKeown_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "abstract",
+      "geometry",
+      "minimalist",
+      "modern",
+      "design",
+      "shapes",
+      "wallpaper"
+    ],
+    "title_keywords": [
+      "fractal",
+      "explorer",
+      "mckeown"
+    ],
+    "description": "A minimalist abstract wallpaper featuring geometric color blocks and flowing curved lines on a neutral background.",
+    "ai_probable": false
+  },
+  {
     "title": "Fractal Explorer SinCos",
     "author": "Tzorben",
     "resolution": "5120x2160",
