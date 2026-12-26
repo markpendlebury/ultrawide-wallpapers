@@ -92332,6 +92332,34 @@
     "ai_probable": true
   },
   {
+    "title": "Merry x istmas  Joyeux x no\u00ebl",
+    "author": "Amigos3D",
+    "resolution": "5120x1440",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-25",
+    "thumb": "thumbs/5120x1440/Merry_x_istmas__Joyeux_x_no\u00ebl_5120x1440.webp",
+    "full": "images/5120x1440/Merry_x_istmas__Joyeux_x_no\u00ebl_5120x1440.jpg",
+    "flair": "Landscapes",
+    "ai": false,
+    "keywords": [
+      "bench",
+      "snow",
+      "winter",
+      "landscape",
+      "nature",
+      "cold",
+      "outdoors"
+    ],
+    "title_keywords": [
+      "merry",
+      "istmas",
+      "joyeux",
+      "no\u00ebl"
+    ],
+    "description": "A wooden bench dusted with snow sits in a vast, snow-covered landscape under a clear blue sky.",
+    "ai_probable": false
+  },
+  {
     "title": "Milky Way 32 9",
     "author": "Unknown",
     "resolution": "5120x1440",
@@ -103070,6 +103098,34 @@
     "ai_probable": false
   },
   {
+    "title": "Fractal Explorer PolSin 5120x2160 + 2560x1080 0",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-25",
+    "thumb": "thumbs/5120x2160/Fractal_Explorer_PolSin_5120x2160_+_2560x1080_0.webp",
+    "full": "images/5120x2160/Fractal_Explorer_PolSin_5120x2160_+_2560x1080_0.jpg",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "fractal",
+      "abstract",
+      "geometric",
+      "green",
+      "pattern",
+      "math",
+      "digital",
+      "art"
+    ],
+    "title_keywords": [
+      "fractal",
+      "explorer",
+      "polsin"
+    ],
+    "description": "A complex fractal design featuring intricate patterns and circular geometric shapes in shades of green and yellow.",
+    "ai_probable": false
+  },
+  {
     "title": "Fractal Explorer SinCos",
     "author": "Tzorben",
     "resolution": "5120x2160",
@@ -108542,6 +108598,137 @@
       "trees"
     ],
     "description": "A dark, misty forest landscape with rolling hills under a starry night sky, depicted in a painterly style.",
+    "ai_probable": false
+  },
+  {
+    "title": "Ultrawide 5120 \u00d7 2160 0",
+    "author": "wiskeychris",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-25",
+    "thumb": "thumbs/5120x2160/Ultrawide_5120_\u00d7_2160_0.webp",
+    "full": "images/5120x2160/Ultrawide_5120_\u00d7_2160_0.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "star wars",
+      "darth vader",
+      "sith",
+      "lightsaber",
+      "dark side",
+      "space",
+      "scifi",
+      "illustration",
+      "art"
+    ],
+    "title_keywords": [
+      "ultrawide"
+    ],
+    "description": "A dark, stylized painting of Darth Vader wielding a glowing red lightsaber against a vibrant turquoise background featuring the Death Star.",
+    "ai_probable": false
+  },
+  {
+    "title": "Ultrawide 5120 \u00d7 2160 1",
+    "author": "wiskeychris",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-25",
+    "thumb": "thumbs/5120x2160/Ultrawide_5120_\u00d7_2160_1.webp",
+    "full": "images/5120x2160/Ultrawide_5120_\u00d7_2160_1.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "iron man",
+      "wolverine",
+      "marvel",
+      "superhero",
+      "comic",
+      "action",
+      "art",
+      "wallpaper"
+    ],
+    "title_keywords": [
+      "ultrawide"
+    ],
+    "description": "A dynamic comic art wallpaper featuring Iron Man in his iconic red and gold armor alongside Wolverine displaying his claws against a red background.",
+    "ai_probable": false
+  },
+  {
+    "title": "Ultrawide 5120 \u00d7 2160 2",
+    "author": "wiskeychris",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-25",
+    "thumb": "thumbs/5120x2160/Ultrawide_5120_\u00d7_2160_2.webp",
+    "full": "images/5120x2160/Ultrawide_5120_\u00d7_2160_2.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "soldiers",
+      "military",
+      "tactical",
+      "glowing",
+      "red",
+      "dark",
+      "action",
+      "sci-fi"
+    ],
+    "title_keywords": [
+      "ultrawide"
+    ],
+    "description": "A group of armed soldiers with glowing yellow visors stands in silhouette against a stark red sky and dark forest backdrop.",
+    "ai_probable": false
+  },
+  {
+    "title": "Ultrawide 5120 \u00d7 2160 3",
+    "author": "wiskeychris",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-25",
+    "thumb": "thumbs/5120x2160/Ultrawide_5120_\u00d7_2160_3.webp",
+    "full": "images/5120x2160/Ultrawide_5120_\u00d7_2160_3.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "star wars",
+      "star destroyer",
+      "stormtrooper",
+      "sci-fi",
+      "space",
+      "empire",
+      "military"
+    ],
+    "title_keywords": [
+      "ultrawide"
+    ],
+    "description": "A Star Destroyer hovers menacingly above a line of stormtroopers standing on a barren landscape under a stormy sky.",
+    "ai_probable": false
+  },
+  {
+    "title": "Ultrawide 5120 \u00d7 2160 4",
+    "author": "wiskeychris",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-25",
+    "thumb": "thumbs/5120x2160/Ultrawide_5120_\u00d7_2160_4.webp",
+    "full": "images/5120x2160/Ultrawide_5120_\u00d7_2160_4.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "sword",
+      "fantasy",
+      "weapon",
+      "dark",
+      "medieval",
+      "mist",
+      "gaming",
+      "steel",
+      "cinematic"
+    ],
+    "title_keywords": [
+      "ultrawide"
+    ],
+    "description": "Two intricately detailed medieval swords stand upright against a dark, misty, and atmospheric background with flying creatures.",
     "ai_probable": false
   },
   {
