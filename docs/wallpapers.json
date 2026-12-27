@@ -127531,6 +127531,37 @@
     "ai_probable": false
   },
   {
+    "title": "Dark Minimal X Mountain Peaks 7680x2160   32 9 OLED",
+    "author": "Amigos3D",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-26",
+    "thumb": "thumbs/7680x2160/Dark_Minimal_X_Mountain_Peaks_7680x2160___32_9_OLED.webp",
+    "full": "images/7680x2160/Dark_Minimal_X_Mountain_Peaks_7680x2160___32_9_OLED.jpg",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "mountain",
+      "dark",
+      "landscape",
+      "nature",
+      "fog",
+      "snow",
+      "minimalist",
+      "night",
+      "cinematic"
+    ],
+    "title_keywords": [
+      "dark",
+      "minimal",
+      "mountain",
+      "peaks",
+      "oled"
+    ],
+    "description": "A dramatic panoramic view of dark, snow-dusted mountains shrouded in moody fog and shadow.",
+    "ai_probable": true
+  },
+  {
     "title": "Daytime",
     "author": "Unknown",
     "resolution": "7680x2160",
