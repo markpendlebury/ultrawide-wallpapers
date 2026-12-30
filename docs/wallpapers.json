@@ -18182,6 +18182,33 @@
     "ai_probable": false
   },
   {
+    "title": "Dark nebula",
+    "author": "Bliz0w0",
+    "resolution": "3440x1440",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-29",
+    "thumb": "thumbs/3440x1440/Dark_nebula_3440x1440.webp",
+    "full": "images/3440x1440/Dark_nebula_3440x1440.png",
+    "flair": "AI",
+    "ai": true,
+    "keywords": [
+      "space",
+      "spaceship",
+      "sci-fi",
+      "futuristic",
+      "fleet",
+      "planets",
+      "nebula",
+      "wallpaper"
+    ],
+    "title_keywords": [
+      "dark",
+      "nebula"
+    ],
+    "description": "A fleet of large spaceships and smaller fighter craft journey through a vibrant green and orange cosmic expanse.",
+    "ai_probable": false
+  },
+  {
     "title": "Dark wolfcloud",
     "author": "Worldly_Instance9653",
     "resolution": "3440x1440",
@@ -100960,6 +100987,33 @@
     ],
     "description": "A glowing abstract geometric structure featuring interlocking ribbons and repeating ornate motifs against a bright background.",
     "ai_probable": true
+  },
+  {
+    "title": "Apophysis Flame 5120x2160 alt6",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2026-12-29",
+    "thumb": "thumbs/5120x2160/Apophysis_Flame_5120x2160_alt6.webp",
+    "full": "images/5120x2160/Apophysis_Flame_5120x2160_alt6.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "abstract",
+      "fractal",
+      "geometric",
+      "pattern",
+      "minimalist",
+      "3d",
+      "art"
+    ],
+    "title_keywords": [
+      "apophysis",
+      "flame",
+      "alt6"
+    ],
+    "description": "An abstract 3D geometric fractal design featuring layered translucent ribbons and a central crystalline structure against a plain background.",
+    "ai_probable": false
   },
   {
     "title": "Approach Storm by Martin Johnson Heade",
@@ -187649,6 +187703,34 @@
     ],
     "description": "An old wooden barn stands alone in a vast, rolling green field under a dark, cloudy sky.",
     "ai_probable": false
+  },
+  {
+    "title": "Swimming among the X flowers",
+    "author": "Amigos3D",
+    "resolution": "7680x2160",
+    "aspect_ratio": "32:9",
+    "date": "2026-12-29",
+    "thumb": "thumbs/7680x2160/Swimming_among_the_X_flowers_7680x2160.webp",
+    "full": "images/7680x2160/Swimming_among_the_X_flowers_7680x2160.jpg",
+    "flair": "32:9",
+    "ai": false,
+    "keywords": [
+      "underwater",
+      "woman",
+      "flowers",
+      "red",
+      "swimming",
+      "fantasy",
+      "surreal",
+      "nature"
+    ],
+    "title_keywords": [
+      "swimming",
+      "among",
+      "flowers"
+    ],
+    "description": "A woman with flowing brown hair swims underwater amidst vibrant red flowers floating in the water.",
+    "ai_probable": true
   },
   {
     "title": "Tech&Nature 500 Wallpapers Pack 7680x2160 0",
