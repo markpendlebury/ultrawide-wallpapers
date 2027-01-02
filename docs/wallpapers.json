@@ -107082,6 +107082,35 @@
     "ai_probable": false
   },
   {
+    "title": "Quaternion based Fractal",
+    "author": "Tzorben",
+    "resolution": "5120x2160",
+    "aspect_ratio": "21:9",
+    "date": "2027-01-01",
+    "thumb": "thumbs/5120x2160/Quaternion_based_Fractal_5120x2160.webp",
+    "full": "images/5120x2160/Quaternion_based_Fractal_5120x2160.png",
+    "flair": "Abstract",
+    "ai": false,
+    "keywords": [
+      "abstract",
+      "3d",
+      "render",
+      "curves",
+      "fluid",
+      "glossy",
+      "red",
+      "modern",
+      "minimalist"
+    ],
+    "title_keywords": [
+      "quaternion",
+      "based",
+      "fractal"
+    ],
+    "description": "A close-up abstract 3D render featuring glossy, organic curves in shades of deep red and dark grey against a neutral background.",
+    "ai_probable": false
+  },
+  {
     "title": "Radiant Meadow Dreams Cat at Sunset",
     "author": "Unknown",
     "resolution": "5120x2160",
